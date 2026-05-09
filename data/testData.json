@@ -1,0 +1,23 @@
+{
+  "users": {
+    "testuser": {
+      "username": "playwrightuser",
+      "password": "YOUR_TEST_PASSWORD_HERE"
+    },
+    "backup": {
+      "username": "testuser2024",
+      "password": "YOUR_TEST_PASSWORD_HERE"
+    }
+  },
+  "products": {
+    "monitor": {
+      "name": "Apple monitor 24",
+      "category": "Monitors"
+    }
+  },
+  "environments": {
+    "qa": "https://qa.demoblaze.com",
+    "uat": "https://uat.demoblaze.com",
+    "prod": "https://www.demoblaze.com"
+  }
+}
